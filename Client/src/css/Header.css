@@ -1,0 +1,72 @@
+.header {
+    height: 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0;
+    background: #095b10;
+    border-bottom: 1px solid #ddd;
+}
+
+.left {
+display: flex;
+align-items: center;
+gap: 10px;
+padding: 0;
+height: 100%;
+}
+
+.right {
+display: flex;
+align-items: center;
+gap: 10px;
+}
+
+.burgerMenu{
+display: flex;
+align-items: center;
+padding-inline: 15px;
+height: 100%;
+background: #06380a;
+}
+
+.icon {
+width: 35px;
+height: 35px;
+cursor: pointer;
+}
+
+.logo{
+display: flex;
+align-items: center;
+gap: 5px;
+user-select: none;
+}
+
+.logo-image {
+height: 45px;
+}
+
+.avatar {
+width: 40px;
+height: 40px;
+border-radius: 50%;
+}
+
+.logo-text{
+user-select: none;
+font-size: 30px;
+color: white;
+}
+
+.profile-text {
+display: flex;
+flex-direction: column;
+text-align: right;
+color: white;
+}
+
+.name {
+font-size: 14px;
+font-weight: 600;
+}
